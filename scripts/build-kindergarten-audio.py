@@ -32,8 +32,8 @@ for word in words:
 assert len(manifest)==52
 (folder/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
 # Only change kindergarten vocabulary playback after every file passes.
-marker="onclick=\"say('\${item.word}')\""
-replacement="onclick=\"K.playWord('\${item.word}')\""
+marker="onclick=\"say('${item.word}')\""
+replacement="onclick=\"K.playWord('${item.word}')\""
 if marker in source:
     source=source.replace(marker,replacement)
 elif replacement not in source:
